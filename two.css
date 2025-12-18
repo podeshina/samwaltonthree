@@ -1,0 +1,696 @@
+/*
+    Styles common across all affiliates
+*/
+
+body, .cs-body {
+    color: #333333;
+    background-color: #ffffff !important;
+    font-family: "Segoe UI", Segoe UI;
+    letter-spacing: 0;
+}
+
+#messages {
+    display: none !important;
+}
+
+.enroll-line-break {
+    max-width: 100%;
+    position: relative;
+    margin-bottom: 32px;
+}
+
+.g-recaptcha {
+    text-align: left;
+}
+
+.cs-no-margin-top {
+    margin-top: 0;
+}
+
+.cs-p-profile-item {
+    font-weight: bold;
+    word-wrap: break-word;
+}
+
+.cs-p-kba-container {
+    margin-bottom: 24px;
+}
+
+.cs-p-kba-question-answer {
+    font-size: 20px;
+    color: #808080;
+}
+
+.cs-forgot-password {
+    line-height: 24px;
+    font-weight: 600;
+    letter-spacing: 0;
+    text-transform: capitalize;
+    text-decoration: underline;
+}
+
+.cs-svg-red {
+    fill:#8a0017;
+}
+
+.cs-form {
+    float: none !important;
+    float: unset !important;
+}
+
+.cs-h1 {
+    font-size: 24px !important;
+    text-align: left;
+    font: normal normal 600 24px/32px Segoe UI;
+    letter-spacing: 0px !important;;
+    color: #333333;
+    text-transform: capitalize !important;
+    opacity: 1;
+    font-weight: 600 !important;
+    line-height: 32px;
+}
+
+h2, .h2 {
+    font-size: 24px;
+}
+
+p {
+    color: #333333;
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.cs-p {
+    font-size: 16px;
+    margin-bottom: 0;
+}
+
+.cs-svg-times {
+    position: absolute;
+    margin-top: 20px;
+    margin-left: 8.5px;
+    margin-right: 16.5px;
+}
+
+button.cs-btn-eye-with-times {
+    border: none;
+    background: transparent !important;
+    line-height: 2rem;
+    right: 1px;
+    padding: 16px 40.5px 8px 16px;
+    -webkit-box-shadow: none !important;
+    box-shadow: none !important;
+    position: absolute;
+    z-index: 2;
+}
+
+button.cs-btn-eye {
+    border: none;
+    background: transparent !important;
+    line-height: 2rem;
+    right: 1px;
+    padding: 20px 16px 8px 16px;
+    -webkit-box-shadow: none !important;
+    box-shadow: none !important;
+    position: absolute;
+    z-index: 2;
+}
+
+button.cs-btn-rsa-help {
+    border: none;
+    background-color: transparent;
+}
+
+.btn:focus, .btn:active:focus {
+    outline: none !important;
+}
+
+.btn-lg, .btn-group-lg>.btn {
+    font-size: 20px;
+    line-height: 32px;
+    font-weight: 600;
+}
+
+.cs-div-page-header {
+    padding-bottom: 32px !important;
+    margin-bottom: 0 !important;
+}
+
+.btn.disabled, .btn:disabled, .btn-outline.disabled, .btn-outline:disabled {
+    opacity: 0.32;
+    -webkit-box-shadow: none;
+    box-shadow: none;
+}
+
+.cs-btn-primary {
+    min-width: 100px;
+    border-radius: 4px;
+    padding: 0 16px;
+    text-align: center;
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 32px;
+    -webkit-box-shadow: 1px 1px 1px rgba(0,5,10,0.4);
+    box-shadow: 1px 1px 1px rgba(0,5,10,0.4);
+    height: 40px;
+}
+
+a.cs-btn-primary {
+    color: #ffffff !important;
+    padding: 2px 16px;
+}
+
+.cs-btn-default {
+    min-width: 100px;
+    border-radius: 4px;
+    padding: 0 16px;
+    text-align: center;
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 32px;
+    -webkit-box-shadow: 1px 1px 1px rgba(0,5,10,0.4);
+    box-shadow: 1px 1px 1px rgba(0,5,10,0.4);
+    height: 40px;
+}
+
+.cs-btn-main {
+    margin-top: 0;
+    height: 40px;
+}
+
+.cs-btn-one-of-one {
+    margin-top: 32px;
+    margin-bottom: 56px;
+    height: 40px;
+}
+
+.cs-btn-first-of-many {
+    margin-top: 40px;
+    margin-bottom: 24px;
+    height: 40px;
+}
+
+.cs-btn-secondary {
+    margin-bottom: 24px;
+    height: 40px;
+    border-width: 2px;
+    min-width: 100px;
+    border-radius: 4px;
+    padding: 0 16px;
+    text-align: center;
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 32px;
+}
+
+.cs-text-contact-support {
+    margin-top: 37px;
+}
+
+.cs-container {
+    width: auto;
+    padding-left: 0;
+    padding-right: 0;
+}
+
+.cs-subheader {
+    padding-top: 8px;
+}
+
+.cs-button {
+    padding-bottom: 16px;
+    margin-bottom: 0;
+}
+
+.cs-button-last {
+    padding-top: 16px;
+    padding-bottom: 32px;
+    margin-bottom: 0;
+}
+
+.cs-div-password {
+    width: 100%;
+    justify-content: flex-end;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+}
+
+.cs-div-policies {
+    padding-top: 11px;
+    padding-bottom: 16px;
+    font-size: 16px;
+}
+
+.cs-div-policies ul {
+    padding-left: 0;
+    list-style-position: inside;
+    margin-bottom: 0;
+}
+
+.form-group {
+    margin-bottom: 32px;
+}
+
+.form-group:last-of-type {
+    margin-bottom: 60px;
+}
+
+.cs-form-label {
+    color: #333333;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 24px;
+    opacity: 1;
+    margin-top: 0;
+    margin-bottom: 0px;
+    padding-top: 16px;
+}
+
+.cs-form-label-error {
+    color: #8A0017;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 24px;
+    opacity: 1;
+    margin-top: 0;
+    margin-bottom: 0px;
+    padding-bottom: 8px;
+    padding-top: 16px;
+}
+
+#wrapper {
+    padding-bottom: 156px;
+}
+
+footer.footer {
+    background-color: #333333;
+    border-top: none;
+    height: 156px;
+    width: auto;
+    min-width: 100%;
+    padding: 28px 16px 32px 16px;
+}
+
+.cs-footer {
+    display: flex !important;
+}
+
+.p-footer {
+    font-size: 12px;
+    color: #ffffff;
+    letter-spacing: 0;
+    line-height: 20px;
+    margin-bottom: 16px;
+}
+
+.cs-footer-left {
+    text-align: left;
+    flex: 2;
+}
+
+.cs-footer-right {
+    text-align: right;
+    flex: 1;
+}
+
+.cs-input {
+    padding-top: 0;
+    padding-bottom: 32px;
+    margin-bottom: 0;
+}
+
+.cs-main-card {
+    display: block;
+    margin: auto;
+    align-self: center!important;
+    text-align: left;
+    width: 360px;
+    min-width: 328px;
+    padding-top: 32px;
+}
+
+.form {
+    width: 100%;
+}
+
+input.form-control {
+    margin-top: 8px;
+}
+
+.form-control {
+    background: #ffffff;
+    border: 1px solid;
+    border-color: #808080;
+    border-radius: 4px !important;
+    color: #666666;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 2rem;
+    max-width: 640px;
+    padding: 4px 16px;
+    opacity: 1;
+    text-align: left;
+    height: 40px;
+}
+
+.cs-input-success {
+    border-color: #53A451 !important;
+}
+
+.cs-input-error {
+    border-color: #8A0017 !important;
+}
+
+.cs-inline-error {
+    color: #8A0017;
+    padding-top: 4px;
+}
+
+.cs-inline {
+    display: inline;
+}
+
+.cs-float-right {
+    float: right;
+}
+
+::-webkit-input-placeholder { /* Edge */
+    color: #666666 !important;
+    font-size: 20px !important;
+    font-weight: 400 !important;
+    line-height: 32px !important;
+}
+
+:-ms-input-placeholder { /* Internet Explorer */
+    color: #666666 !important;
+    font-size: 20px !important;
+    font-weight: 400 !important;
+    line-height: 32px !important;
+}
+
+::placeholder {
+    color: #666666 !important;
+    font-size: 20px !important;
+    font-weight: 400 !important;
+    line-height: 32px !important;
+}
+
+.fr-logo {
+    width: 225px;
+    height: auto;
+    padding-bottom: 32px;
+    margin-bottom: 0 !important;
+    margin-top: 0 !important;
+}
+
+
+#login-base .cs-div-page-header {
+    padding-bottom: 0;
+}
+
+#login-base {
+    padding-bottom: 0;
+}
+
+.cs-div-page-header {
+    margin: 0;
+}
+
+.cs-li-password-rule-passed {
+    color: #333333;
+}
+
+.cs-li-password-rule-failed {
+    color: #808080;
+}
+
+.cs-checkmark {
+    padding-left: 5px;
+    display: inline-block;
+    width: 16px;
+    height: 16px;
+}
+
+.no-display {
+    display: none;
+}
+
+.cs-div-alert {
+    margin-bottom: 15px;
+    padding: 8px 12px 12px 12px;
+    border-radius: 4px;
+    font-weight: 600;
+}
+
+.cs-alert {
+    color: #8A0017;
+    background: #F8E7EB;
+    border: 1px solid #8A0017;
+}
+
+.alert-success, .cs-alert-success {
+    color: #003D0A;
+    background: #E4F0E5;
+    border: 1px solid #257B2D;
+}
+
+.alert-warning, .cs-alert-warning {
+    color: #524300;
+    background: #F3F2E0;
+    border: 1px solid #706500;
+}
+
+.alert-danger, .cs-alert-danger {
+    color: #8A0017;
+    background: #F8E7EB;
+    border: 1px solid #C5252E;
+}
+
+.alert-info, .cs-alert-info {
+    color: #002B80;
+    background: #E7EBF6;
+    border: 1px solid #3156B7;
+}
+
+.alert-success p, .cs-alert-success p {
+    color: #003D0A;
+}
+
+.alert-warning p, .cs-alert-warning p {
+    color: #524300;
+}
+
+.alert-danger p, .cs-alert-danger p {
+    color: #8A0017;
+}
+
+.alert-info p, .cs-alert-info p {
+    color: #002B80;
+}
+
+.cs-server-alert-danger {
+    color: #8A0017;
+    background: #F8E7EB;
+    border-bottom: 1px solid #C5252E;
+    margin-bottom: 0;
+    padding-top: 9px;
+    padding-bottom: 10px;
+    padding-left: 15px;
+    border-radius: 0;
+    font-weight: 600;
+    font-size: 16px;
+    text-align: center;
+}
+
+.cs-server-svg-times {
+    float: right;
+    margin-right: 29px;
+    cursor: pointer;
+}
+
+.cs-footer-text-left, .cs-footer-text-right {
+    text-align: center;
+}
+
+.modal-open {
+    overflow: auto !important;
+}
+
+.cs-bs-dialog button.close {
+    font-weight: 800;
+    opacity: 1;
+}
+
+.cs-bs-dialog .modal-content {
+    top: 200px;
+    background-color: #ffffff;
+    border-radius: 1px;
+}
+
+.cs-bs-dialog .modal-header {
+    border-bottom: 0px;
+}
+
+.cs-bs-dialog .bootstrap-dialog-title {
+    font-weight: 600;
+    font-size: 24px;
+}
+
+.cs-bs-dialog .bootstrap-dialog-message {
+	color: #666666;
+	font-size: 16px;
+}
+
+.cs-bs-dialog .rsa-help-image {
+    display: block;
+    margin: 30px auto;
+    width: 285px;
+    height: 180px;
+    background-size: 100%;
+    background-image: url('../../images/rsaToken-2x.png');
+}
+
+.consent-checkbox {
+    font-size: 16px;
+}
+
+.consent-btn {
+    margin-right: 16px;
+}
+
+/* X-Small devices (portrait phones, less than 576px) */
+/* No media query for `xs` since this is the default in Bootstrap */
+
+
+.fdic-logo-holder {
+    height: 40px;
+    width: 100%;
+    display: grid;
+    align-items: center;
+}
+
+.main-logo-holder {
+    height: 60px;
+    width: 100%;
+    display: grid;
+    align-items: center;
+}
+
+.cs-main-card {
+    padding-left: 30px;
+    padding-right: 30px;
+}
+
+footer.footer {
+    padding: 28px 30px 32px 30px;
+    width: 100%;
+    min-width: 328px;
+}
+
+
+/* Small devices (landscape phones, 576px and up) */
+@media (min-width: 576px) { 
+    
+    .fdic-logo-holder {
+        height: 40px;
+        width: 100%;
+        display: grid;
+        align-items: center;
+    }
+    .main-logo-holder {
+        height: 60px;
+        width: 100%;
+        display: grid;
+        align-items: center;
+    }
+    .cs-main-card {
+        width: 526px;
+        padding-top: 64px;
+    }
+    footer.footer {
+        width: 100%;
+        padding: 28px 25px 32px 25px;
+    }
+ }
+ 
+/* Medium devices (tablets, 768px and up) */
+@media (min-width: 768px) { 
+        
+    .fdic-logo-holder {
+        height: 40px;
+        width: 100%;
+        display: grid;
+        align-items: center;
+    }
+
+    .main-logo-holder {
+        height: 60px;
+        width: 100%;
+        display: grid;
+        align-items: center;
+    }
+    .cs-main-card {
+        width: 576px;
+        padding-top: 64px;
+    }
+    .col-sm-offset-3 {
+        margin-left: 0;
+    }
+    footer.footer {
+        width: 100%;
+        padding: 28px 34px 32px 34px;
+    }
+ }
+ 
+/* Large devices (desktops, 992px and up) */
+@media (min-width: 992px) { 
+        
+    .fdic-logo-holder {
+        height: 40px;
+        width: 100%;
+        display: grid;
+        align-items: center;
+    }
+    .main-logo-holder {
+        height: 80px;
+        width: 100%;
+        display: grid;
+        align-items: center;
+    }
+    .cs-footer-text-left {
+        text-align: left;
+    }
+    .cs-footer-text-right {
+        text-align: right;
+    }
+    footer.footer {
+        width: 100%;
+        padding: 48px 44px 32px 44px;
+    }
+ }
+ 
+/* X-Large devices (large desktops, 1200px and up) */
+@media (min-width: 1200px) {
+        
+    .fdic-logo-holder {
+        height: 40px;
+        width: 100%;
+        display: grid;
+        align-items: center;
+    }
+
+    .main-logo-holder {
+        height: 80px;
+        width: 100%;
+        display: grid;
+        align-items: center;
+    }
+    .p-footer {
+        margin-bottom: 32px;
+    }
+    footer.footer {
+        width: 100%;
+        padding: 32px 53px;
+    }
+ }

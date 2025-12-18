@@ -1,0 +1,351 @@
+/*
+ * The contents of this file are subject to the terms of the Common Development and
+ * Distribution License (the License). You may not use this file except in compliance with the
+ * License.
+ *
+ * You can obtain a copy of the License at legal/CDDLv1.0.txt. See the License for the
+ * specific language governing permission and limitations under the License.
+ *
+ * When distributing Covered Software, include this CDDL Header Notice in each file and include
+ * the License file at legal/CDDLv1.0.txt. If applicable, add the following below the CDDL
+ * Header, with the fields enclosed by brackets [] replaced by your own identifying
+ * information: "Portions copyright [year] [name of copyright owner]".
+ *
+ * Copyright 2015-2018 ForgeRock AS.
+ */
+.cs-div-page-header, .cs-div-page-header.page-header-min h3 {
+    border-bottom: 1px solid #2b2f31;
+}
+
+.am-panel-card:hover:not(.am-panel-card-muted) {
+    border-color: #486B64;
+}
+
+.am-panel-card:hover:not(.am-panel-card-muted) .card-icon-circle {
+    background-color: #7CCABA;
+}
+
+.am-panel-card .bg-muted {
+    background-color: #263035;
+    color: #374e56;
+}
+
+.dropdown-header {
+    font-size: inherit;
+}
+
+.btn-toolbar.page-toolbar {
+    border-color: #444;
+}
+
+label {
+    font-weight: normal;
+}
+
+.navbar-inverse {
+    background-image: -webkit-linear-gradient(top, #373c3e 0%, #1f2223 100%);
+    background-image: -o-linear-gradient(top, #373c3e 0%, #1f2223 100%);
+    background-image: -webkit-gradient(linear, left top, left bottom, from(#373c3e), to(#1f2223));
+    background-image: linear-gradient(to bottom, #373c3e 0%, #1f2223 100%);
+    background-repeat: repeat-x;
+    filter: progid:DXImageTransform.Microsoft.gradient(startColorstr='#ff373c3e', endColorstr='#ff1f2223', GradientType=0);
+    filter: progid:DXImageTransform.Microsoft.gradient(enabled = false);
+}
+
+#loginContent > li > a {
+    margin: -3px 0 -4px;
+}
+
+/*
+primary: #005499
+primary-1000: #00080e
+primary-750: #002e54
+primary-350: #458cb4
+primary-200: #8bb1d0
+priamry-25: #e7eff5
+
+secondary: #64b828
+secondary-1000: #0a1104
+secondary-750: #376516
+secondary-350: #8ecb62
+secondary-200: #b8de9d
+secondary-25: #f0f8eb
+
+secondary-2: #ffcf3d
+secondary-2-1000: #181306
+secondary-2-750: #8c7122
+secondary-2-350: #ffdc71
+secondary-2-200: #ffe9a6
+secondary-2-25: #fffaed
+*/
+
+a, a.cs-p-link {
+    background-color: none;
+    border: none;
+    border-color: none;
+    border-radius: none;
+    color: #005499 !important;
+    text-decoration: underline;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+a, a.cs-p-link:visited {
+    background-color: none;
+    border: none;
+    border-color: none;
+    border-radius: none;
+    color: #455897;
+    text-decoration: underline;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+a, a:focus, a.cs-p-link:hover, a.cs-p-link:focus {
+    color: #005499;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+p.cs-p-link {
+    color: #003366;
+    font-size: 16px;
+    text-decoration: underline;
+    font-weight: 500;
+}
+
+.cs-p-link.cs-forgot-password.cs-inline.cs-float-right {
+    color: #003366;
+    font-size: 16px;
+    text-decoration: underline;
+    font-weight: 600;
+}
+
+button.cs-btn-eye {
+    color: #005499;
+}
+
+button.cs-btn-eye:hover, button.cs-btn-eye:focus, button.cs-btn-eye.focus {
+    color: #005499;
+}
+
+path.a {
+    fill: #005499 !important;
+}
+
+.cs-btn-primary, .cs-btn-one-of-one, .cs-btn-first-of-many {
+    color: #fff;
+    background-color: #005499;
+    border-color: #002e54;
+}
+
+.cs-btn-secondary {
+    color: #005499;
+    background-color: #ffffff;
+    border-color: #005499;
+}
+
+.cs-btn-secondary:hover, .cs-btn-secondary:focus {
+    color: #005499;
+    background-color: #D3EBFC;
+    border-color: #005499;
+}
+
+.cs-btn-primary:focus {
+    background-color: #002e54;
+}
+
+.cs-btn-primary:hover {
+    background-color: #002e54;
+    border-color: #005499;
+}
+
+.cs-btn-primary:not(:disabled):not(.disabled):active, .cs-btn-primary:not(:disabled):not(.disabled).active, .show > .cs-btn-primary.dropdown-toggle {
+    color: #fff;
+    background-color: #005499;
+    border-color: #002e54;
+}
+
+.cs-btn-primary.disabled, [disabled].cs-btn-primary, fieldset[disabled] .cs-btn-primary, .cs-btn-primary.disabled:hover, [disabled].cs-btn-primary:hover, fieldset[disabled] .cs-btn-primary:hover, .cs-btn-primary.disabled:focus, [disabled].cs-btn-primary:focus, fieldset[disabled] .cs-btn-primary:focus, .cs-btn-primary.disabled.focus, [disabled].cs-btn-primary.focus, fieldset[disabled] .cs-btn-primary.focus, .cs-btn-primary.disabled:active, [disabled].cs-btn-primary:active, fieldset[disabled] .cs-btn-primary:active, .cs-btn-primary.disabled.active, [disabled].cs-btn-primary.active, fieldset[disabled] .cs-btn-primary.active {
+    color: #fff;
+    background-color: #005499;
+    border-color: #002e54;
+}
+
+.cs-text-primary {
+    color: #005499;
+}
+
+.main-logo-holder {
+    background: #005499 0% 0% no-repeat padding-box;
+}
+
+.fdic-logo-holder {
+    background: #D3EBFC 0% 0% no-repeat padding-box;
+}
+
+/* X-Small devices (portrait phones, less than 576px) */
+/* No media query for `xs` since this is the default in Bootstrap */
+
+.fdic-logo {
+    /* Layout Properties */
+    margin-left:4.4vw;
+    width: 227px;
+    height: 26px;
+    /* UI Properties */
+    opacity: 1;
+}
+#cs-fdic-logo {
+    display: none;
+}
+#cs-fdic-logo-small {
+    display: inline;
+}
+.main-logo {
+    /* Layout Properties */
+    margin-left:4.4vw;
+    width: 332px;
+    height: 20px;
+    /* UI Properties */
+    opacity: 1;
+}
+
+#cs-logo {
+    display: none;
+}
+#cs-logo-small {
+    display: inline;
+}
+
+/* Small devices (landscape phones, 576px and up) */
+@media (min-width: 576px) { 
+    .fdic-logo {
+        /* Layout Properties */
+        margin-left:4.4vw;
+        width: 392px;
+        height: 16px;
+        /* UI Properties */
+        opacity: 1;
+    }
+    #cs-fdic-logo {
+        display: inline;
+    }
+
+    #cs-fdic-logo-small {
+        display: none;
+    }
+    .main-logo {
+        /* Layout Properties */
+        margin-left:4.4vw;
+        width: 398px;
+        height: 24px;
+        /* UI Properties */
+        opacity: 1;
+    }
+    #cs-logo {
+        display: inline;
+    }
+    #cs-logo-small {
+        display: none;
+    }
+ }
+ 
+/* Medium devices (tablets, 768px and up) */
+@media (min-width: 768px) { 
+
+    .fdic-logo {
+        /* Layout Properties */
+        margin-left:4.4vw;
+        width: 392px;
+        height: 16px;
+        /* UI Properties */
+        opacity: 1;
+    }
+    #cs-fdic-logo {
+        display: inline;
+    }
+    #cs-fdic-logo-small {
+        display: none;
+    }
+    .main-logo {/* Layout Properties */
+        margin-left:4.4vw;
+        width: 398px;
+        height: 24px;
+        /* UI Properties */
+        opacity: 1;
+    }
+    #cs-logo {
+        display: inline;
+    }
+    #cs-logo-small {
+        display: none;
+    }
+ }
+ 
+/* Large devices (desktops, 992px and up) */
+@media (min-width: 992px) { 
+
+    .fdic-logo {
+        /* Layout Properties */
+        margin-left:4.4vw;
+        width: 392px;
+        height: 16px;
+        /* UI Properties */
+        opacity: 1;
+    }
+    #cs-fdic-logo {
+        display: inline;
+    }
+    #cs-fdic-logo-small {
+        display: none;
+    }
+    .main-logo {
+        /* Layout Properties */
+        margin-left:4.4vw;
+        width: 531px;
+        height: 32px;
+        /* UI Properties */
+        opacity: 1;
+    }
+    #cs-logo {
+        display: inline;
+    }
+    #cs-logo-small {
+        display: none;
+    }
+ }
+ 
+/* X-Large devices (large desktops, 1200px and up) */
+@media (min-width: 1200px) { 
+    
+    .fdic-logo {
+        /* Layout Properties */
+        margin-left:4.4vw;
+        width: 392px;
+        height: 16px;
+        /* UI Properties */
+        opacity: 1;
+    }
+    #cs-fdic-logo {
+        display: inline;
+    }
+    #cs-fdic-logo-small {
+        display: none;
+    }
+    .main-logo {
+        /* Layout Properties */
+        margin-left:4.4vw;
+        width: 531px;
+        height: 32px;
+        /* UI Properties */
+        opacity: 1;
+    }
+    #cs-logo {
+        display: inline;
+    }
+    #cs-logo-small {
+        display: none;
+    }
+
+ }
